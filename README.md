@@ -24,12 +24,12 @@ I like solving problems, exploring new technologies, and turning random ideas in
 ## 🚀 Featured Projects
 
 ### 🤖 AI, Machine Learning & Data
-- ** Agentic Pipeline Hackathon: 2026 Thai Election OCR Challenge** — Automated document extraction combining `EasyOCR`, `OpenCV`, `PyThaiNLP`, and fuzzy string matching (`TheFuzz` / Levenshtein distance).
-- **FahMai RAG Hackathon** — Hybrid retrieval pipeline using `BAAI/bge-m3`, `BM25`, `CrossEncoder`, and `ThaiLLM/THaLLE`.
-- **From Data to Insight: Domestic Violence Data Storytelling** — End-to-end Python exploratory data analysis, data-quality cleaning log, and Power BI dashboard preparation.
+- [**Agentic Pipeline Hackathon: 2026 Thai Election OCR Challenge**](https://github.com/jinjtp/SuperAI-SS-6-Election-OCR-MiniHackathon) — Automated document extraction combining `EasyOCR`, `OpenCV`, `PyThaiNLP`, and fuzzy string matching (`TheFuzz` / Levenshtein distance).
+- [**FahMai RAG Hackathon**](https://github.com/jinjtp/SuperAI-SS-6-RAG-MiniHackathon) — Hybrid retrieval pipeline using `BAAI/bge-m3`, `BM25`, `CrossEncoder`, and `ThaiLLM/THaLLE`.
+- [**From Data to Insight: Domestic Violence Data Storytelling**](https://github.com/jinjtp/SuperAI-SS-6-Storytelling-MiniHackathon) — End-to-end Python exploratory data analysis, data-quality cleaning log, and Power BI dashboard preparation.
 
 ### ⚙️ Robotics, Control & Mechanical Engineering
-- **Dual-Axis Pan-Tilt Solar Tracker** — Kinematic simulation in `MATLAB Symbolic Math` and physical tracking prototype.
+- [**Spherical Parallel Mechanism**](https://github.com/jinjtp/Spherical-Parallel-Mechanism) — Kinematic simulation in `MATLAB Symbolic Math` and physical tracking prototype.
 
 ---
 
