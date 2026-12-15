@@ -57,7 +57,7 @@ I like solving problems, exploring new technologies, and turning random ideas in
 
 ## 📫 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/jinjuta-peecharsoontorn-035aa1282/])
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jinjuta-peecharsoontorn-035aa1282/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:jinjuta.peech@gmail.com)
 <!--
 **jinjtp/jinjtp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
